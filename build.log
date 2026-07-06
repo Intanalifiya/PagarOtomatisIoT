@@ -1,0 +1,531 @@
+Processing esp32dev (platform: espressif32; board: esp32dev; framework: arduino; lib_deps: MFRC522, ESP32Servo)
+--------------------------------------------------------------------------------
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (6.13.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.0 (4.11.0) 
+ - toolchain-xtensa-esp32 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 35 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- MFRC522 @ 1.4.12 (License: Unlicense, Path: D:\PagarOtomatisIoT\.pio\libdeps\esp32dev\MFRC522)
+|   |-- SPI @ 2.0.0 (License: Unknown, Path: C:\Users\intan\.platformio\packages\framework-arduinoespressif32\libraries\SPI)
+|-- ESP32Servo @ 3.2.0 (License: Unknown, Path: D:\PagarOtomatisIoT\.pio\libdeps\esp32dev\ESP32Servo)
+|-- SPI @ 2.0.0 (License: Unknown, Path: C:\Users\intan\.platformio\packages\framework-arduinoespressif32\libraries\SPI)
+|-- WebServer @ 2.0.0 (License: Unknown, Path: C:\Users\intan\.platformio\packages\framework-arduinoespressif32\libraries\WebServer)
+|   |-- WiFi @ 2.0.0 (License: Unknown, Path: C:\Users\intan\.platformio\packages\framework-arduinoespressif32\libraries\WiFi)
+|   |-- FS @ 2.0.0 (License: Unknown, Path: C:\Users\intan\.platformio\packages\framework-arduinoespressif32\libraries\FS)
+|-- WiFi @ 2.0.0 (License: Unknown, Path: C:\Users\intan\.platformio\packages\framework-arduinoespressif32\libraries\WiFi)
+Building in release mode
+<lambda>(["checkprogsize"], [".pio\build\esp32dev\firmware.elf"])
+MethodWrapper(["checkprogsize"], [".pio\build\esp32dev\firmware.elf"])
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  13.9% (used 45580 bytes from 327680 bytes)
+Flash: [======    ]  60.9% (used 798801 bytes from 1310720 bytes)
+.pio\build\esp32dev\firmware.elf  :
+
+section                                                                                                                                                                   size         addr
+
+.rtc.text                                                                                                                                                                    0   1074528256
+
+.rtc.dummy                                                                                                                                                                   0   1073217536
+
+.rtc.force_fast                                                                                                                                                              0   1073217536
+
+.rtc_noinit                                                                                                                                                                 16   1342177792
+
+.rtc.force_slow                                                                                                                                                              0   1342177808
+
+.iram0.vectors                                                                                                                                                            1027   1074266112
+
+.iram0.text                                                                                                                                                              76259   1074267140
+
+.dram0.data                                                                                                                                                              24612   1073470304
+
+.ext_ram_noinit                                                                                                                                                              0   1065353216
+
+.noinit                                                                                                                                                                      0   1073494916
+
+.ext_ram.bss                                                                                                                                                                 0   1065353216
+
+.dram0.bss                                                                                                                                                               20968   1073494920
+
+.flash.appdesc                                                                                                                                                             256   1061158944
+
+.flash.rodata                                                                                                                                                           115372   1061159200
+
+.flash.rodata_noload                                                                                                                                                     15854   1061274572
+
+.flash.text                                                                                                                                                             581531   1074593824
+
+.phyiram.0                                                                                                                                                                  43   1075175356
+
+.phyiram.1                                                                                                                                                                 125   1075175400
+
+.phyiram.2                                                                                                                                                                 542   1075175528
+
+.phyiram.3                                                                                                                                                                 178   1075176072
+
+.phyiram.6                                                                                                                                                                 222   1075176252
+
+.phyiram.4                                                                                                                                                                 234   1075176476
+
+.phyiram.7                                                                                                                                                                 228   1075176712
+
+.phyiram.8                                                                                                                                                                 547   1075176940
+
+.phyiram.9                                                                                                                                                                 387   1075177488
+
+.phyiram.10                                                                                                                                                                142   1075177876
+
+.phyiram.13                                                                                                                                                                392   1075178020
+
+.phyiram.15                                                                                                                                                                186   1075178412
+
+.phyiram.14                                                                                                                                                                239   1075178600
+
+.phyiram.16                                                                                                                                                                459   1075178840
+
+.phyiram.18                                                                                                                                                                114   1075179300
+
+.phyiram.12                                                                                                                                                                120   1075179416
+
+.phyiram.17                                                                                                                                                                238   1075179536
+
+.phyiram.24                                                                                                                                                                 74   1075179776
+
+.phyiram.25                                                                                                                                                                 49   1075179852
+
+.phyiram.26                                                                                                                                                                259   1075179904
+
+.phyiram.27                                                                                                                                                                135   1075180164
+
+.phyiram.22                                                                                                                                                                 97   1075180300
+
+.phyiram.20                                                                                                                                                                270   1075180400
+
+.phyiram.21                                                                                                                                                                158   1075180672
+
+.phyiram.19                                                                                                                                                                735   1075180832
+
+.iram0.text_end                                                                                                                                                              1   1074343399
+
+.iram0.data                                                                                                                                                                  0   1074343400
+
+.iram0.bss                                                                                                                                                                   0   1074343400
+
+.dram0.heap_start                                                                                                                                                            0   1073515888
+
+.xt.prop                                                                                                                                                                484440            0
+
+.xt.lit                                                                                                                                                                  15944            0
+
+.xtensa.info                                                                                                                                                                56            0
+
+.comment                                                                                                                                                                   282            0
+
+.xt.lit._ZN3UriD5Ev                                                                                                                                                          8            0
+
+.xt.lit._ZN3Uri9canHandleERK6StringRSt6vectorIS0_SaIS0_EE                                                                                                                    0            0
+
+.xt.lit._ZNK3Uri5cloneEv                                                                                                                                                     0            0
+
+.xt.prop._ZN3UriD5Ev                                                                                                                                                        12            0
+
+.xt.prop._ZN3Uri9canHandleERK6StringRSt6vectorIS0_SaIS0_EE                                                                                                                  36            0
+
+.xt.prop._ZNK3Uri5cloneEv                                                                                                                                                   84            0
+
+.xt.prop._ZN3Uri12initPathArgsERSt6vectorI6StringSaIS1_EE                                                                                                                   36            0
+
+.xt.prop._ZNSt17_Function_handlerIFvvEPS0_E9_M_invokeERKSt9_Any_data                                                                                                        36            0
+
+.xt.prop._ZNSt14_Function_base13_Base_managerIPFvvEE10_M_managerERSt9_Any_dataRKS4_St18_Manager_operation                                                                   60            0
+
+.xt.prop._ZN3UriD2Ev                                                                                                                                                        36            0
+
+.xt.prop._ZN3UriD0Ev                                                                                                                                                        36            0
+
+.xt.prop._ZNSt14_Function_baseD2Ev                                                                                                                                          36            0
+
+.xt.prop._ZTV3Uri                                                                                                                                                           12            0
+
+.xt.prop._ZTV7MFRC522                                                                                                                                                       12            0
+
+.xt.lit._ZN8ESP32PWM6hasPwmEi                                                                                                                                                8            0
+
+.xt.prop._ZN8ESP32PWM6hasPwmEi                                                                                                                                              84            0
+
+.xt.prop._ZTV8ESP32PWM                                                                                                                                                      12            0
+
+.xt.lit._ZNSt8functionIFv18arduino_event_id_t20arduino_event_info_tEEC5ERKS3_                                                                                                0            0
+
+.xt.lit._ZN15WiFiEventCbListC5ERKS_                                                                                                                                          0            0
+
+.xt.prop._ZNSt8functionIFv18arduino_event_id_t20arduino_event_info_tEEC5ERKS3_                                                                                               0            0
+
+.xt.prop._ZN15WiFiEventCbListC5ERKS_                                                                                                                                         0            0
+
+.xt.prop._ZNSt8functionIFv18arduino_event_id_t20arduino_event_info_tEEC2ERKS3_                                                                                              60            0
+
+.xt.prop._ZN15WiFiEventCbListC2ERKS_                                                                                                                                        36            0
+
+.xt.lit._ZN22FunctionRequestHandler9canUploadE6String                                                                                                                        0            0
+
+.xt.lit._ZN9WebServer21_currentClientWrite_PEPKcj                                                                                                                            8            0
+
+.xt.lit._ZN14RequestHandlerD5Ev                                                                                                                                              8            0
+
+.xt.lit._ZN9WebServer19_currentClientWriteEPKcj                                                                                                                              0            0
+
+.xt.lit._ZN9WebServer6clientEv                                                                                                                                               8            0
+
+.xt.lit._ZNK6String10startsWithEPKc                                                                                                                                          0            0
+
+.xt.lit._ZNK6String9substringEj                                                                                                                                              0            0
+
+.xt.lit._ZN22FunctionRequestHandlerD5Ev                                                                                                                                      8            0
+
+.xt.lit._ZNSt8functionIFvvEEC5ERKS1_                                                                                                                                         0            0
+
+.xt.lit._ZNKSt8functionIFvvEEclEv                                                                                                                                            0            0
+
+.xt.lit._ZN22FunctionRequestHandler3rawER9WebServer6StringR7HTTPRaw                                                                                                          0            0
+
+.xt.lit._ZN22FunctionRequestHandler6uploadER9WebServer6StringR10HTTPUpload                                                                                                   0            0
+
+.xt.lit._ZN22FunctionRequestHandler6handleER9WebServer11http_method6String                                                                                                   0            0
+
+.xt.lit._ZNSt10unique_ptrI10HTTPUploadSt14default_deleteIS0_EED5Ev                                                                                                           0            0
+
+.xt.lit._ZNSt10unique_ptrI7HTTPRawSt14default_deleteIS0_EED5Ev                                                                                                               0            0
+
+.xt.prop._ZN22FunctionRequestHandler9canUploadE6String                                                                                                                      96            0
+
+.xt.prop._ZN9WebServer21_currentClientWrite_PEPKcj                                                                                                                          48            0
+
+.xt.prop._ZN14RequestHandlerD5Ev                                                                                                                                            12            0
+
+.xt.prop._ZN9WebServer19_currentClientWriteEPKcj                                                                                                                            36            0
+
+.xt.prop._ZN9WebServer6clientEv                                                                                                                                             72            0
+
+.xt.prop._ZNK6String10startsWithEPKc                                                                                                                                        60            0
+
+.xt.prop._ZNK6String9substringEj                                                                                                                                            60            0
+
+.xt.prop._ZN22FunctionRequestHandlerD5Ev                                                                                                                                    12            0
+
+.xt.prop._ZNSt8functionIFvvEEC5ERKS1_                                                                                                                                        0            0
+
+.xt.prop._ZNKSt8functionIFvvEEclEv                                                                                                                                          48            0
+
+.xt.prop._ZN22FunctionRequestHandler3rawER9WebServer6StringR7HTTPRaw                                                                                                        72            0
+
+.xt.prop._ZN22FunctionRequestHandler6uploadER9WebServer6StringR10HTTPUpload                                                                                                 72            0
+
+.xt.prop._ZN22FunctionRequestHandler6handleER9WebServer11http_method6String                                                                                                 72            0
+
+.xt.prop._ZNSt10unique_ptrI10HTTPUploadSt14default_deleteIS0_EED5Ev                                                                                                          0            0
+
+.xt.prop._ZNSt10unique_ptrI7HTTPRawSt14default_deleteIS0_EED5Ev                                                                                                              0            0
+
+.xt.prop._ZN5Print17availableForWriteEv                                                                                                                                     36            0
+
+.xt.prop._ZN6Stream9readBytesEPhj                                                                                                                                           36            0
+
+.xt.prop._ZN14RequestHandler9canHandleE11http_method6String                                                                                                                 36            0
+
+.xt.prop._ZN14RequestHandler9canUploadE6String                                                                                                                              36            0
+
+.xt.prop._ZN14RequestHandler6canRawE6String                                                                                                                                 36            0
+
+.xt.prop._ZN14RequestHandler6handleER9WebServer11http_method6String                                                                                                         36            0
+
+.xt.prop._ZN14RequestHandler6uploadER9WebServer6StringR10HTTPUpload                                                                                                         36            0
+
+.xt.prop._ZN14RequestHandler3rawER9WebServer6StringR7HTTPRaw                                                                                                                36            0
+
+.xt.prop._ZN22FunctionRequestHandler6canRawE6String                                                                                                                         48            0
+
+.xt.prop._ZN22FunctionRequestHandler9canHandleE11http_method6String                                                                                                         36            0
+
+.xt.prop._ZN14RequestHandlerD2Ev                                                                                                                                            60            0
+
+.xt.prop._ZN14RequestHandlerD0Ev                                                                                                                                            36            0
+
+.xt.prop._ZNK6String6lengthEv                                                                                                                                               72            0
+
+.xt.prop._ZN22FunctionRequestHandlerD2Ev                                                                                                                                    36            0
+
+.xt.prop._ZN22FunctionRequestHandlerD0Ev                                                                                                                                    36            0
+
+.xt.prop._ZNSt14__shared_countILN9__gnu_cxx12_Lock_policyE2EED2Ev                                                                                                           60            0
+
+.xt.prop._ZNSt8functionIFvvEEC2ERKS1_                                                                                                                                       60            0
+
+.xt.prop._ZNSt10unique_ptrI10HTTPUploadSt14default_deleteIS0_EED2Ev                                                                                                         36            0
+
+.xt.prop._ZNSt10unique_ptrI7HTTPRawSt14default_deleteIS0_EED2Ev                                                                                                             36            0
+
+.xt.prop._ZTV14RequestHandler                                                                                                                                               12            0
+
+.xt.prop._ZTV22FunctionRequestHandler                                                                                                                                       12            0
+
+.xt.prop._ZTV9WebServer                                                                                                                                                     12            0
+
+.xt.lit._ZN9WebServer15RequestArgumentD5Ev                                                                                                                                   0            0
+
+.xt.lit._ZN9WebServer15RequestArgumentC5Ev                                                                                                                                   8            0
+
+.xt.prop._ZN9WebServer15RequestArgumentD5Ev                                                                                                                                  0            0
+
+.xt.prop._ZN9WebServer15RequestArgumentC5Ev                                                                                                                                 12            0
+
+.xt.prop._ZN9WebServer15RequestArgumentD2Ev                                                                                                                                 36            0
+
+.xt.prop._ZN9WebServer15RequestArgumentC2Ev                                                                                                                                 84            0
+
+.xt.prop._ZN14HardwareSerial9readBytesEPcj                                                                                                                                  36            0
+
+.xt.prop._ZTV14HardwareSerial                                                                                                                                               12            0
+
+.xt.lit._ZN9IPAddressD5Ev                                                                                                                                                    0            0
+
+.xt.prop._ZN9IPAddressD5Ev                                                                                                                                                   0            0
+
+.xt.prop._ZN9IPAddressD2Ev                                                                                                                                                  36            0
+
+.xt.prop._ZN9IPAddressD0Ev                                                                                                                                                  36            0
+
+.xt.prop._ZTV9IPAddress                                                                                                                                                     12            0
+
+.xt.lit._ZN5Print5writeEPKc                                                                                                                                                  0            0
+
+.xt.prop._ZN5Print5writeEPKc                                                                                                                                                48            0
+
+.xt.prop._ZN5Print5flushEv                                                                                                                                                  36            0
+
+.xt.lit._ZN6String4initEv                                                                                                                                                    8            0
+
+.xt.prop._ZN6String4initEv                                                                                                                                                  48            0
+
+.xt.prop._ZNK6String3lenEv                                                                                                                                                  60            0
+
+.xt.prop._ZN6String6setLenEi                                                                                                                                                72            0
+
+.xt.lit._ZN3nvs4Lock4initEv                                                                                                                                                  0            0
+
+.xt.prop._ZN3nvs4Lock4initEv                                                                                                                                                72            0
+
+.xt.prop._ZN14intrusive_listI14NVSHandleEntryE5eraseENS1_8iteratorE                                                                                                         84            0
+
+.xt.lit._ZN14intrusive_listIN3nvs7Storage14NamespaceEntryEE17clearAndFreeNodesEv                                                                                             0            0
+
+.xt.prop._ZN14intrusive_listIN3nvs7Storage14NamespaceEntryEE17clearAndFreeNodesEv                                                                                          108            0
+
+.xt.prop._ZN14intrusive_listIN3nvs7Storage14NamespaceEntryEE9push_backEPS2_                                                                                                 60            0
+
+.xt.prop._ZTVN3nvs15NVSHandleSimpleE                                                                                                                                        12            0
+
+.xt.lit._ZN3nvs12NVSPartitionD5Ev                                                                                                                                            0            0
+
+.xt.prop._ZN3nvs12NVSPartitionD5Ev                                                                                                                                           0            0
+
+.xt.prop._ZN3nvs12NVSPartitionD2Ev                                                                                                                                          36            0
+
+.xt.prop._ZN3nvs12NVSPartitionD0Ev                                                                                                                                          36            0
+
+.xt.prop._ZTVN3nvs12NVSPartitionE                                                                                                                                           12            0
+
+.xt.lit._ZN3nvs19NVSPartitionManagerD5Ev                                                                                                                                     0            0
+
+.xt.prop._ZN3nvs19NVSPartitionManagerD5Ev                                                                                                                                    0            0
+
+.xt.prop._ZN3nvs19NVSPartitionManagerD2Ev                                                                                                                                   36            0
+
+.xt.prop._ZN3nvs19NVSPartitionManagerD0Ev                                                                                                                                   36            0
+
+.xt.prop._ZN14intrusive_listIN3nvs12NVSPartitionEE5eraseENS2_8iteratorE                                                                                                     84            0
+
+.xt.prop._ZN14intrusive_listIN3nvs15NVSHandleSimpleEE5eraseENS2_8iteratorE                                                                                                  84            0
+
+.xt.prop._ZTVN3nvs19NVSPartitionManagerE                                                                                                                                    12            0
+
+.xt.prop._ZN14intrusive_listIN3nvs8HashList13HashListBlockEE5eraseENS3_8iteratorE                                                                                           84            0
+
+.xt.lit._ZN3nvs4ItemC5EhNS_8ItemTypeEhPKch                                                                                                                                   0            0
+
+.xt.prop._ZN3nvs4ItemC5EhNS_8ItemTypeEhPKch                                                                                                                                  0            0
+
+.xt.prop._ZN3nvs20isVariableLengthTypeENS_8ItemTypeE                                                                                                                        48            0
+
+.xt.prop._ZN3nvs4ItemC2EhNS_8ItemTypeEhPKch                                                                                                                                 60            0
+
+.xt.prop._ZNK19CompressedEnumTableIN3nvs4Page10EntryStateELj2ELj126EE3getEjPS2_                                                                                             48            0
+
+.xt.lit._ZN14intrusive_listIN3nvs4PageEE5clearEv                                                                                                                             0            0
+
+.xt.prop._ZN14intrusive_listIN3nvs4PageEE5clearEv                                                                                                                           60            0
+
+.xt.prop._ZN14intrusive_listIN3nvs4PageEE9push_backEPS1_                                                                                                                    60            0
+
+.xt.prop._ZN14intrusive_listIN3nvs4PageEE5eraseENS2_8iteratorE                                                                                                              84            0
+
+.xt.lit._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv                                                                                                                      8            0
+
+.xt.lit._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv                                                                                                                    8            0
+
+.xt.lit._ZN9__gnu_cxx24__concurrence_lock_errorD5Ev                                                                                                                          8            0
+
+.xt.lit._ZN9__gnu_cxx26__concurrence_unlock_errorD5Ev                                                                                                                        8            0
+
+.xt.lit._ZN9__gnu_cxx7__mutex4lockEv                                                                                                                                         8            0
+
+.xt.lit._ZN9__gnu_cxx13__scoped_lockD5Ev                                                                                                                                     8            0
+
+.xt.prop._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv                                                                                                                    48            0
+
+.xt.prop._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv                                                                                                                  48            0
+
+.xt.prop._ZN9__gnu_cxx24__concurrence_lock_errorD5Ev                                                                                                                        12            0
+
+.xt.prop._ZN9__gnu_cxx26__concurrence_unlock_errorD5Ev                                                                                                                      12            0
+
+.xt.prop._ZN9__gnu_cxx7__mutex4lockEv                                                                                                                                       48            0
+
+.xt.prop._ZN9__gnu_cxx13__scoped_lockD5Ev                                                                                                                                   12            0
+
+.xt.prop._ZN9__gnu_cxx24__concurrence_lock_errorD2Ev                                                                                                                        36            0
+
+.xt.prop._ZN9__gnu_cxx26__concurrence_unlock_errorD2Ev                                                                                                                      36            0
+
+.xt.prop._ZN9__gnu_cxx24__concurrence_lock_errorD0Ev                                                                                                                        36            0
+
+.xt.prop._ZN9__gnu_cxx26__concurrence_unlock_errorD0Ev                                                                                                                      36            0
+
+.xt.prop._ZN9__gnu_cxx13__scoped_lockD2Ev                                                                                                                                   72            0
+
+.xt.prop._ZTISt9exception                                                                                                                                                   12            0
+
+.xt.prop._ZTIN9__gnu_cxx24__concurrence_lock_errorE                                                                                                                         12            0
+
+.xt.prop._ZTIN9__gnu_cxx26__concurrence_unlock_errorE                                                                                                                       12            0
+
+.xt.prop._ZTVN9__gnu_cxx24__concurrence_lock_errorE                                                                                                                         12            0
+
+.xt.prop._ZTVN9__gnu_cxx26__concurrence_unlock_errorE                                                                                                                       12            0
+
+.xt.prop._ZTISt9bad_alloc                                                                                                                                                   12            0
+
+.xt.prop._ZTVSt9bad_alloc                                                                                                                                                   12            0
+
+.xt.prop._ZTVN10__cxxabiv120__si_class_type_infoE                                                                                                                           12            0
+
+.xt.prop._ZTISt17bad_function_call                                                                                                                                          12            0
+
+.xt.prop._ZTVSt17bad_function_call                                                                                                                                          12            0
+
+.xt.prop._ZTVN10__cxxabiv117__class_type_infoE                                                                                                                              12            0
+
+.xt.lit._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EED5Ev                                                                                   0            0
+
+.xt.lit._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE10_M_destroyEv                                                                         0            0
+
+.xt.lit._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EED5Ev                                                                                       0            0
+
+.xt.lit._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE10_M_destroyEv                                                                             0            0
+
+.xt.lit._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv                                                                             8            0
+
+.xt.lit._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv                                                                         8            0
+
+.xt.lit._ZN18WiFiClientRxBuffer11r_availableEv                                                                                                                               8            0
+
+.xt.lit._ZN18WiFiClientRxBuffer10fillBufferEv                                                                                                                                8            0
+
+.xt.lit._ZN18WiFiClientRxBuffer4readEPhj                                                                                                                                     8            0
+
+.xt.lit._ZNSt12__shared_ptrI22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE5resetIS0_EENSt9enable_ifIXsrSt21__sp_is_constructibleIS0_T_E5valueEvE4typeEPS7_           8            0
+
+.xt.lit._ZNSt12__shared_ptrI18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE5resetIS0_EENSt9enable_ifIXsrSt21__sp_is_constructibleIS0_T_E5valueEvE4typeEPS7_               8            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EED5Ev                                                                                  0            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE10_M_destroyEv                                                                       36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EED5Ev                                                                                      0            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE10_M_destroyEv                                                                           36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv                                                                           60            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv                                                                       60            0
+
+.xt.prop._ZN18WiFiClientRxBuffer11r_availableEv                                                                                                                             84            0
+
+.xt.prop._ZN18WiFiClientRxBuffer10fillBufferEv                                                                                                                             144            0
+
+.xt.prop._ZN18WiFiClientRxBuffer4readEPhj                                                                                                                                  192            0
+
+.xt.prop._ZNSt12__shared_ptrI22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE5resetIS0_EENSt9enable_ifIXsrSt21__sp_is_constructibleIS0_T_E5valueEvE4typeEPS7_         96            0
+
+.xt.prop._ZNSt12__shared_ptrI18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE5resetIS0_EENSt9enable_ifIXsrSt21__sp_is_constructibleIS0_T_E5valueEvE4typeEPS7_             96            0
+
+.xt.prop._ZN10WiFiClientcvbEv                                                                                                                                               36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EED2Ev                                                                                     36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EED2Ev                                                                                 36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE14_M_get_deleterERKSt9type_info                                                          36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE14_M_get_deleterERKSt9type_info                                                      36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EED0Ev                                                                                 36            0
+
+.xt.prop._ZNSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EED0Ev                                                                                     36            0
+
+.xt.prop._ZNSt16_Sp_counted_baseILN9__gnu_cxx12_Lock_policyE2EE10_M_releaseEv                                                                                               60            0
+
+.xt.prop._ZTV10WiFiClient                                                                                                                                                   12            0
+
+.xt.prop._ZTVSt15_Sp_counted_ptrIP22WiFiClientSocketHandleLN9__gnu_cxx12_Lock_policyE2EE                                                                                    12            0
+
+.xt.prop._ZTVSt15_Sp_counted_ptrIP18WiFiClientRxBufferLN9__gnu_cxx12_Lock_policyE2EE                                                                                        12            0
+
+.xt.lit._ZN10WiFiServerD5Ev                                                                                                                                                  8            0
+
+.xt.prop._ZN10WiFiServerD5Ev                                                                                                                                                12            0
+
+.xt.prop._ZN10WiFiServer5writeEh                                                                                                                                            36            0
+
+.xt.prop._ZN10WiFiServerD2Ev                                                                                                                                                36            0
+
+.xt.prop._ZN10WiFiServerD0Ev                                                                                                                                                36            0
+
+.xt.prop._ZTV10WiFiServer                                                                                                                                                   12            0
+
+.debug_frame                                                                                                                                                            136324            0
+
+.debug_info                                                                                                                                                            5787066            0
+
+.debug_abbrev                                                                                                                                                           481497            0
+
+.debug_loc                                                                                                                                                             1058779            0
+
+.debug_aranges                                                                                                                                                           52976            0
+
+.debug_ranges                                                                                                                                                           136816            0
+
+.debug_line                                                                                                                                                            2508560            0
+
+.debug_str                                                                                                                                                              510026            0
+
+Total                                                                                                                                                                 12020555
+========================= [SUCCESS] Took 5.85 seconds =========================

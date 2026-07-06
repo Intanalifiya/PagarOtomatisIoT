@@ -1,0 +1,8 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32dev/firmware.bin'
+elf = '.pio/build/esp32dev/firmware.elf'
+# Akses dashboard dari browser host menggunakan http://localhost:8080 ketika net.forward diaktifkan.
+[[net.forward]]
+from = "localhost:8080"
+to = "target:80"

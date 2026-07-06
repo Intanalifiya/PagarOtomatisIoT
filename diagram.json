@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "author": "Intan Alifiya",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 48, "left": 475.24, "attrs": {} },
+    { "type": "board-mfrc522", "id": "rfid1", "top": -41.05, "left": 675.44, "attrs": {} },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 83.6,
+      "left": 166,
+      "rotate": 180,
+      "attrs": {}
+    },
+    { "type": "wokwi-led", "id": "led1", "top": 303.6, "left": 503, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 303.6,
+      "left": 589.4,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 388.8,
+      "left": 575.45,
+      "rotate": 90,
+      "attrs": { "value": "220000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 397,
+      "left": 488.75,
+      "rotate": 270,
+      "attrs": { "value": "220000" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -93.6,
+      "left": 453,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "rfid1:SDA", "esp:5", "green", [ "h-76.8", "v240" ] ],
+    [ "rfid1:SCK", "esp:18", "green", [ "h-67.2", "v220.8" ] ],
+    [ "rfid1:MOSI", "esp:23", "green", [ "h-57.6", "v144" ] ],
+    [ "rfid1:MISO", "esp:19", "green", [ "h-48", "v192" ] ],
+    [ "rfid1:GND", "esp:GND.1", "black", [ "h-38.4", "v220.8", "h-192", "v-67.2" ] ],
+    [ "rfid1:RST", "esp:22", "green", [ "h-28.8", "v115.2" ] ],
+    [ "rfid1:3.3V", "esp:3V3", "green", [ "h-19.2", "v-28.8", "h-163.35" ] ],
+    [ "servo1:V+", "esp:5V", "red", [ "h19.2", "v-0.1", "h28.8", "v124.8" ] ],
+    [ "servo1:GND", "esp:GND.1", "black", [ "h28.8", "v67.2" ] ],
+    [ "servo1:PWM", "esp:13", "orange", [ "h28.8", "v-0.2", "h38.4", "v96" ] ],
+    [ "bz1:2", "esp:27", "green", [ "v28.8", "h-48.4", "v220.8" ] ],
+    [ "bz1:1", "esp:GND.1", "black", [ "h-48", "v278.4" ] ],
+    [ "r1:1", "led2:C", "black", [ "h0" ] ],
+    [ "r1:2", "esp:GND.1", "black", [ "v18", "h-144", "v-240" ] ],
+    [ "led2:A", "esp:2", "green", [ "h16.4", "v-146.4" ] ],
+    [ "r2:2", "led1:C", "black", [ "h0" ] ],
+    [ "r2:1", "esp:GND.1", "black", [ "h-76.8", "v-230.4" ] ],
+    [ "led1:A", "esp:4", "green", [ "h57.6", "v-153.6" ] ]
+  ],
+  "dependencies": {}
+}
